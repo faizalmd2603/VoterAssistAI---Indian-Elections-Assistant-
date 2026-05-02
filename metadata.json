@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Vote Assistant",
+  "description": "AI-powered elections assistant for Indian voters, providing Lok Sabha and Tamil Nadu election guidance, polling station locations, and official resources.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["AI Chat", "Google Maps Integration"]
+}
